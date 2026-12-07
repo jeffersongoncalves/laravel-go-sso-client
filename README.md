@@ -2,6 +2,10 @@
 
 # Laravel Go SSO Client
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-sso-client?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-sso-client/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-sso-client/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-sso-client/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-sso-client?style=flat-square)](LICENSE.md)
+
 SSO client for [Laravel for Go](https://go.laravel.com):
 
 - login with the OAuth2 authorization code flow + PKCE (S256);
