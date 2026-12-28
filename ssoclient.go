@@ -480,14 +480,14 @@ func (Authenticate) Handle(r *web.Request, next web.Next) *web.Response {
 }
 
 // Client is the package: the SSO steps plus the routes that log users of type U in.
-type Client[U any] struct {
+type Client[U auth.Authenticatable] struct {
 	*SSO
 	sync      SyncFunc[U]
 	configure []func(cfg *Config)
 }
 
 // New returns the package. sync maps claims to your user; configure runs after the env vars.
-func New[U any](sync SyncFunc[U], configure ...func(cfg *Config)) *Client[U] {
+func New[U auth.Authenticatable](sync SyncFunc[U], configure ...func(cfg *Config)) *Client[U] {
 	cfg := DefaultConfig()
 	for _, c := range configure {
 		c(&cfg)
